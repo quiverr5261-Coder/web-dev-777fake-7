@@ -1,0 +1,34 @@
+body {
+    background-image:Url("2050\ City.jpeg");
+    Background-size:covor;
+    background-position:center;
+    background-repeat:no-repeat;
+    background-color: lightblue;
+    min-height: 100vh;
+}
+
+h1 {
+    color: blue;
+    background-color: lightcyan;
+    border-color:cyan;
+    border-style: solid;
+    border-radius: 20px;
+}
+
+h2 {
+    color: purple;
+}
+
+h3 {
+    color: darkblue;
+    background-color: lightyellow;
+    border-color: blue;
+    border-style: dotted;
+    border-radius: 15px
+
+}
+
+p {
+    color: black;
+    background-color:white;
+}
